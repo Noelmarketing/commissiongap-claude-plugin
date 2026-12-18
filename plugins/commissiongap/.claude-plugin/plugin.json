@@ -1,8 +1,8 @@
 {
   "name": "commissiongap",
   "displayName": "CommissionGap",
-  "version": "1.0.0",
-  "description": "Use your CommissionGap affiliate links while writing: insert correctly marked links (rel=\"sponsored\"), add disclosures and check drafts for merchants that are linked without tracking or mentioned without a link.",
+  "version": "1.1.0",
+  "description": "Find the affiliate commission your websites lose and fix it while you write: findings ranked by euro value, website scans, page checks, correctly marked affiliate links (rel=\"sponsored\") and disclosures.",
   "author": {
     "name": "CommissionGap",
     "url": "https://commissiongap.com"

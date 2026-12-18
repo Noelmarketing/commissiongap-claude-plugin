@@ -1,6 +1,6 @@
 # CommissionGap plugin for Claude
 
-Plugin marketplace for [CommissionGap](https://commissiongap.com): use your own affiliate links while Claude writes, and check drafts for merchants linked without tracking, merchants mentioned without a link, missing `rel="sponsored"` and missing disclosures.
+Plugin marketplace for [CommissionGap](https://commissiongap.com): see which affiliate problems cost your websites the most commission, use your own affiliate links while Claude writes, and check drafts and pages for merchants linked without tracking, merchants mentioned without a link, missing `rel="sponsored"` and missing disclosures.
 
 ## Install in Claude Code
 
@@ -21,9 +21,10 @@ In claude.ai and the Claude apps you can also add the connector directly: Settin
 | `plugins/commissiongap/.claude-plugin/plugin.json` | Plugin manifest |
 | `plugins/commissiongap/.mcp.json` | CommissionGap MCP server (`https://commissiongap.com/api/mcp`) |
 | `plugins/commissiongap/skills/affiliate-links` | Insert your affiliate links and a disclosure while writing |
-| `plugins/commissiongap/skills/affiliate-check` | Check a draft for missing or untracked affiliate links |
+| `plugins/commissiongap/skills/affiliate-check` | Check a draft or a published page for missing or untracked affiliate links |
+| `plugins/commissiongap/skills/affiliate-revenue` | Findings ranked by lost commission in euro, and new scans on request |
 
-All tools are read-only. Details: [plugins/commissiongap/README.md](plugins/commissiongap/README.md).
+All tools except `start_scan` only read; nothing is published, changed or deleted. Details: [plugins/commissiongap/README.md](plugins/commissiongap/README.md).
 
 ## Links
 

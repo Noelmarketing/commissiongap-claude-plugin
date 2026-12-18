@@ -5,16 +5,22 @@
     "url": "https://commissiongap.com"
   },
   "metadata": {
-    "description": "CommissionGap plugins for Claude: insert your own affiliate links and check drafts for missing links and disclosures."
+    "description": "CommissionGap plugins for Claude: find lost affiliate commission, insert your own affiliate links and check content for missing links and disclosures."
   },
   "plugins": [
     {
       "name": "commissiongap",
       "source": "./plugins/commissiongap",
-      "description": "Use your CommissionGap affiliate links while writing and check drafts for untracked merchant links and missing disclosures.",
-      "version": "1.0.0",
+      "description": "See which affiliate problems cost your websites the most, start scans, check pages and drafts, and insert your own correctly marked affiliate links.",
+      "version": "1.1.0",
       "category": "productivity",
-      "keywords": ["affiliate", "seo", "blogging", "content", "mcp"]
+      "keywords": [
+        "affiliate",
+        "seo",
+        "blogging",
+        "content",
+        "mcp"
+      ]
     }
   ]
 }

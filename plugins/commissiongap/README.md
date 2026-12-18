@@ -6,11 +6,12 @@ CommissionGap finds the affiliate commission a website loses: links to merchants
 
 - **Connects the CommissionGap MCP server** (`https://commissiongap.com/api/mcp`). You sign in with your CommissionGap account the first time a tool is used; no API key is stored in the plugin.
 - **Skill `affiliate-links`**: when Claude writes or edits a post that recommends products, it uses your own affiliate links from CommissionGap, marks them with `rel="sponsored nofollow"` and adds a disclosure in the language of the text.
-- **Skill `affiliate-check`**: checks a draft or file for untracked merchant links, unlinked merchant mentions, missing `rel="sponsored"` and a missing disclosure, and offers to fix them.
+- **Skill `affiliate-check`**: checks a draft, a file or a published page for untracked merchant links, unlinked merchant mentions, missing `rel="sponsored"` and a missing disclosure, and offers to fix them.
+- **Skill `affiliate-revenue`**: shows which problems on your websites cost the most commission (in euro per month), what to fix first, and starts a new scan when you ask.
 
 ## Tools
 
-All tools are read-only. They never publish or change anything.
+All tools except `start_scan` only read. None of them publishes, changes or deletes anything; `start_scan` queues a scan and uses page quota, and the skills only start one when you ask.
 
 | Tool | Purpose |
 | --- | --- |
@@ -19,6 +20,11 @@ All tools are read-only. They never publish or change anything.
 | `build_affiliate_link` | Ready-to-paste link markup (HTML, Markdown, MDX or JSX) |
 | `get_affiliate_disclosure` | A disclosure text in 8 languages |
 | `check_affiliate_content` | Findings for a draft text or HTML |
+| `list_websites` | Your websites with latest scan, open findings and their euro value |
+| `list_findings` | Open findings sorted by estimated lost commission per month |
+| `get_scan_status` | Progress and result of a scan |
+| `start_scan` | Start a scan of a verified website |
+| `check_page` | Check one published page by URL |
 
 ## Requirements
 
@@ -36,7 +42,7 @@ Then run any request that needs affiliate links. Claude Code opens the Commissio
 
 ## Privacy
 
-The plugin sends only what a tool needs: the draft text for `check_affiliate_content`, programme names and anchor texts for links. Nothing runs in the background. See https://commissiongap.com/en/privacy. You can disconnect Claude at any time in CommissionGap under Settings → Integrations → Connected apps.
+The plugin sends only what a tool needs: the draft text for `check_affiliate_content`, a page URL for `check_page`, programme names and anchor texts for links. Scan results stay in CommissionGap; Claude reads the findings you ask about. Nothing runs in the background. See https://commissiongap.com/en/privacy. You can disconnect Claude at any time in CommissionGap under Settings → Integrations → Connected apps.
 
 ## Support
 
