@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "commissiongap": {
+      "type": "http",
+      "url": "https://commissiongap.com/api/mcp"
+    }
+  }
+}

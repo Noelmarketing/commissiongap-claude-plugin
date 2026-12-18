@@ -1,0 +1,22 @@
+{
+  "name": "commissiongap",
+  "displayName": "CommissionGap",
+  "version": "1.0.0",
+  "description": "Use your CommissionGap affiliate links while writing: insert correctly marked links (rel=\"sponsored\"), add disclosures and check drafts for merchants that are linked without tracking or mentioned without a link.",
+  "author": {
+    "name": "CommissionGap",
+    "url": "https://commissiongap.com"
+  },
+  "homepage": "https://commissiongap.com",
+  "license": "MIT",
+  "keywords": [
+    "affiliate",
+    "affiliate-links",
+    "seo",
+    "blogging",
+    "content",
+    "disclosure"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://commissiongap.com/en/privacy"
+}

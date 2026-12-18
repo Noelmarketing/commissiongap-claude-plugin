@@ -1,0 +1,20 @@
+{
+  "name": "commissiongap",
+  "owner": {
+    "name": "CommissionGap",
+    "url": "https://commissiongap.com"
+  },
+  "metadata": {
+    "description": "CommissionGap plugins for Claude: insert your own affiliate links and check drafts for missing links and disclosures."
+  },
+  "plugins": [
+    {
+      "name": "commissiongap",
+      "source": "./plugins/commissiongap",
+      "description": "Use your CommissionGap affiliate links while writing and check drafts for untracked merchant links and missing disclosures.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["affiliate", "seo", "blogging", "content", "mcp"]
+    }
+  ]
+}
