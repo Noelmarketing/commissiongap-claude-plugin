@@ -23,8 +23,15 @@ The values are estimates (`valueSource`, `valueRangeEur`, `valueBasis`): say "ab
 
 CommissionGap does not edit the website. Help the user fix the source: build replacement links with `build_affiliate_link` (see the `affiliate-links` skill), add a disclosure with `get_affiliate_disclosure`, or, when the user shares the page source, rewrite only the affected links.
 
+When the user says a finding is fixed, or not a problem, offer to record it with `update_finding` (`resolved` or `ignored`, with a short note of what changed). Do it only for the findings they confirm. The next scan checks resolved pages again.
+
 ## New scan
 
 `start_scan` crawls the website and uses the workspace's monthly page quota. Only start one when the user asks for it or agrees: say which website and, if they gave one, how many pages. Then follow it with `get_scan_status` and, once it is `completed`, show the new top findings with `list_findings`. If a scan is already running, follow that one instead.
 
 For a single page, `check_page` is faster and uses no quota.
+
+## Plans and permissions
+
+- On the Free plan, `list_findings` returns only the most valuable findings and `check_page` has a small daily limit. When the result says so (`hiddenFindings`, `free_limit_reached`), tell the user once, with the `upgradeUrl`; do not repeat it in every answer.
+- `start_scan` and `update_finding` only exist when the user allowed changes while connecting. If they are missing and the user asks for a scan or to mark a finding, explain that they can reconnect CommissionGap and tick "allow changes", or do it in the dashboard.

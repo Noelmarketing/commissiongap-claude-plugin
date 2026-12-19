@@ -22,5 +22,5 @@ The CommissionGap MCP server knows which affiliate programmes the user has joine
 ## Notes
 
 - Never change the meaning of the text to fit more links in. Links belong where a reader would expect them.
-- The tools only read data; they never publish or change anything in CommissionGap.
-- If a tool answers that the plan does not include MCP, tell the user that connecting AI assistants needs a Starter or Pro plan at commissiongap.com.
+- These tools only read data; they never publish anything or change the website.
+- If a tool reports a Free plan limit, mention it once with the upgrade link it gives, then carry on with what is available.

@@ -7,11 +7,11 @@ CommissionGap finds the affiliate commission a website loses: links to merchants
 - **Connects the CommissionGap MCP server** (`https://commissiongap.com/api/mcp`). You sign in with your CommissionGap account the first time a tool is used; no API key is stored in the plugin.
 - **Skill `affiliate-links`**: when Claude writes or edits a post that recommends products, it uses your own affiliate links from CommissionGap, marks them with `rel="sponsored nofollow"` and adds a disclosure in the language of the text.
 - **Skill `affiliate-check`**: checks a draft, a file or a published page for untracked merchant links, unlinked merchant mentions, missing `rel="sponsored"` and a missing disclosure, and offers to fix them.
-- **Skill `affiliate-revenue`**: shows which problems on your websites cost the most commission (in euro per month), what to fix first, and starts a new scan when you ask.
+- **Skill `affiliate-revenue`**: shows which problems on your websites cost the most commission (in euro per month), what to fix first, starts a new scan and marks findings as resolved when you ask.
 
 ## Tools
 
-All tools except `start_scan` only read. None of them publishes, changes or deletes anything; `start_scan` queues a scan and uses page quota, and the skills only start one when you ask.
+All tools except `start_scan` and `update_finding` only read. None of them changes your website, publishes or deletes anything. `start_scan` queues a scan (it uses page quota) and `update_finding` sets a finding's status in CommissionGap; both are only available if you allow changes when connecting, and the skills only use them when you ask.
 
 | Tool | Purpose |
 | --- | --- |
@@ -25,10 +25,11 @@ All tools except `start_scan` only read. None of them publishes, changes or dele
 | `get_scan_status` | Progress and result of a scan |
 | `start_scan` | Start a scan of a verified website |
 | `check_page` | Check one published page by URL |
+| `update_finding` | Mark a finding as resolved, ignored, reviewed or new |
 
 ## Requirements
 
-- A CommissionGap account with a Starter or Pro plan (MCP access). Sign up at https://commissiongap.com.
+- A CommissionGap account. Every plan can connect; on Free, Claude sees the 3 most valuable findings and can check 5 pages a day. Starter and Pro show all findings. Sign up at https://commissiongap.com.
 - Add your affiliate programmes and links in CommissionGap first.
 
 ## Install in Claude Code
